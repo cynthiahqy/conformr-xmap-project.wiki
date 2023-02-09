@@ -93,11 +93,11 @@ classDiagram
     class xmap {
         <<Abstract>>
         List~from,to,weights~
-        +char col_from
-        +char col_to
-        +char col_weights
-        -vector from_set
-        -vector~named bool~
+        +attr~char~ col_from
+        +attr~char~ col_to
+        +attr~char~ col_weights
+        -attr~char-vector~ from_set
+        -attr~bool-vector~ link_types
         + has_*_links()*
         + print()*
         + xmap_viz_*()*
