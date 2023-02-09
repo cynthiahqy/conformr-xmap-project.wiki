@@ -81,7 +81,7 @@ print/plot:
 ```mermaid
 
 classDiagram
-    direction RL
+    direction BT
     xmap_df <|-- dataframe
     xmap <.. xmap_tbl
     xmap_tbl <|-- xmap_df
@@ -125,10 +125,10 @@ classDiagram
     class dataframe{
       List~3 columns~
       +validate_as_xmap()
-      +new_xmap(type="df,tbl,igraph,matrix")
-      ~new_xmap_*()
-      +as_xmap(type="df,tbl,igraph,matrix")
-      ~as_xmap_*()
+      +new_xmap_*()
+      +as_xmap_*()
+      -new_xmap(type="df,tbl,igraph,matrix")
+      -as_xmap(type="df,tbl,igraph,matrix")
       -df_checks_()
     }
     class xmap_tbl {
