@@ -82,7 +82,7 @@ print/plot:
 
 classDiagram
     direction RL
-    xmap <|-- dataframe
+    xmap_df <|-- dataframe
     xmap <.. xmap_tbl
     xmap_tbl <|-- xmap_df
     xmap <.. xmap_igraph
