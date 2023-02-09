@@ -4,10 +4,10 @@ Welcome to the conformr-project wiki!
 
 ### xmap subclasses
 
-- `xmap_df`
-- `xmap_tbl`
-- `xmap_igraph`
-- `xmap_matrix`
+- [ ] `xmap_df`
+- [ ] `xmap_tbl`
+- [ ] `xmap_igraph`
+- [ ] `xmap_matrix`
 
 ### links generics & methods
 
