@@ -81,7 +81,7 @@ print/plot:
 ```mermaid
 
 classDiagram
-    direction BT
+    direction RL
     xmap_df <|-- dataframe
     xmap <.. xmap_tbl
     xmap_tbl <|-- xmap_df
