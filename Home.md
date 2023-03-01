@@ -5,7 +5,8 @@ Welcome to the conformr-project wiki!
 A rough guide to what emojis in commit messages mean (somewhat inspired by [gitmoji.dev](https://gitmoji.dev)
 
 - 📦 package related changes: modify extras, render docs, build package, bump version etc.
-- 🔥 remove code/content (also: `remove`
+- 💥 breaking changes
+- 🔥 remove code/content (also: `remove`)
 - (🚚 reorganise/move files, content etc.)
 - 💬 add/modify cli messages
 - 🚧 WIP: code that doesn't yet work properly
@@ -14,6 +15,7 @@ A rough guide to what emojis in commit messages mean (somewhat inspired by [gitm
 - ✏️ fix typos, minor content additions, renaming sections
 - 📝 add extended documentation, design notes (also: `add note`)
 - `docs:` add/modify roxygen2 strings
+- `chore:` add/modify project assets (.gitignore, Makefiles etc.)
 
 ## Planned classes & functions
 
