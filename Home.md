@@ -10,7 +10,7 @@ A rough guide to what emojis in commit messages mean (somewhat inspired by [gitm
 - (🚚 reorganise/move files, content etc.)
 - 💬 add/modify cli messages
 - 🚧 WIP: code that doesn't yet work properly
-- 🦴 litr doc changes, add placeholder sections, skeleton code
+- 🦴 `:bone:` litr doc changes, add placeholder sections, skeleton code
 - 🐛 fix minor code bugs
 - ✏️ fix typos, minor content additions, renaming sections
 - 📝 add extended documentation, design notes (also: `add note`)
