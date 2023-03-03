@@ -7,6 +7,7 @@ A rough guide to what emojis in commit messages mean (somewhat inspired by [gitm
 - 📦 package related changes: modify extras, render docs, build package, bump version etc.
 - 💥 breaking changes
 - 🔥 remove code/content (also: `remove`)
+- :broom: clean up, remove unused/dead code, documentation etc.
 - (🚚 reorganise/move files, content etc.)
 - 💬 add/modify cli messages
 - 🚧 WIP: code that doesn't yet work properly
