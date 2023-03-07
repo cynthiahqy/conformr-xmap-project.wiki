@@ -9,7 +9,7 @@ A rough guide to what emojis in commit messages mean (somewhat inspired by [gitm
 - 🔥 remove code/content (also: `remove`)
 - :broom: clean up, remove unused/dead code, documentation etc.
 - (🚚 reorganise/move files, content etc.)
-- 💬 add/modify cli messages
+- 💬 `:speech_balloon:` add/modify cli messages
 - 🚧 WIP: code that doesn't yet work properly
 - 🦴 `:bone:` litr doc changes, add placeholder sections, skeleton code
 - 🐛 fix minor code bugs
