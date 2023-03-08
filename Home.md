@@ -18,6 +18,33 @@ A rough guide to what emojis in commit messages mean (somewhat inspired by [gitm
 - `docs:` add/modify roxygen2 strings
 - `chore:` add/modify project assets (.gitignore, Makefiles etc.)
 
+## Planned Packages
+
+The initial package has been split into 3 packages to reflect the different conceptual and tooling contributions:
+
+### `xmap` / `crossmap` for S3 class implementation
+- designed around graph representation of cross mapping rather than tabular form.
+- more conceptual details of the mathematical abstractions (graph/matrix properties)
+- implements validation of crossmap properties (conditions necessary to guarantee no loss/corruption of data in transformation)
+- print methods etc.
+- contains highly stylised toy examples for illustration and testing.
+- minimal dependencies
+
+### `xmaptools` for auxiliary functions / enhancements:
+- visualisation of crosswalks and crossmaps, 
+- conversion of crossmaps to non-essential classes (igraph, sparse-matrix etc.)
+- helpers for generating/modifying weights -- i.e. for perturbation analysis, data-driven mappings, equal weight default
+- contains simplified versions of real world crosswalks with a bias towards nice visualisations.
+- depends on `xmap`
+
+### `conformr` for workflow support:
+- data-wrangling focused vignettes, practical how-to's and tutorials
+- multi-map and grouped transformations
+- source data validation (no missingness etc.)
+- focused on actually transforming the data
+- ships with "real world" data and crosswalk examples
+- depends on both `xmap`, and probably suggests `xmaptools`
+
 ## Planned classes & functions
 
 ### xmap subclasses
@@ -40,7 +67,6 @@ A rough guide to what emojis in commit messages mean (somewhat inspired by [gitm
 new_xmap: xmap_ (construction)
 
 - [ ] `new_xmap_df()`
-- [ ] `new_xmap_tbl()`
 - [ ] `new_xmap_igraph()`
 - [ ] `new_xmap_matrix()`
 
