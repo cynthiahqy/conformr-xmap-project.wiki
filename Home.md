@@ -12,9 +12,9 @@ A rough guide to what emojis in commit messages mean (somewhat inspired by [gitm
 - 💬 `:speech_balloon:` add/modify cli messages
 - 🚧 WIP: code that doesn't yet work properly
 - 🦴 `:bone:` litr doc changes, add placeholder sections, skeleton code
-- 🐛 fix minor code bugs
-- ✏️ fix typos, minor content additions, renaming sections
-- 📝 add extended documentation, design notes (also: `add note`)
+- 🐛 `:bug:` fix minor code bugs
+- ✏️ `:pencil2:` fix typos, minor content additions, renaming sections
+- 📝 `:memo:` add extended documentation, design notes (also: `add note`)
 - `docs:` add/modify roxygen2 strings
 - `chore:` add/modify project assets (.gitignore, Makefiles etc.)
 
