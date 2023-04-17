@@ -5,7 +5,7 @@ Welcome to the conformr-project wiki!
 A rough guide to what emojis in commit messages mean (somewhat inspired by [gitmoji.dev](https://gitmoji.dev)
 
 - 📦 package related changes: modify extras, render docs, build package, bump version etc.
-- 💥 breaking changes
+- 💥 breaking changes `:boom:`
 - 🔥 remove code/content (also: `remove`)
 - :broom: clean up, remove unused/dead code, documentation etc.
 - (🚚 reorganise/move files, content etc.)
