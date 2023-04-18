@@ -10,6 +10,7 @@ A rough guide to what emojis in commit messages mean (somewhat inspired by [gitm
 - :broom: clean up, remove unused/dead code, documentation etc.
 - 🚚 reorganise/move files, content, rename functions etc.
 - ♻️ `:recycle:` refactor (and optionally rename) fncs
+- 🧪 `:test_tube:` add missing tests
 - 💬 `:speech_balloon:` add/modify cli messages
 - 🚧 WIP: code that doesn't yet work properly
 - 🦴 `:bone:` litr doc changes, add placeholder sections, skeleton code
